@@ -1,0 +1,1 @@
+VietVR is available as a free download, and the source code is available under the Creative Commons Attribution-Noncommercial-Sharealike 4.0 International License, a copy of which can be found here.
